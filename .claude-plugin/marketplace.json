@@ -1,0 +1,14 @@
+{
+  "name": "reidond-iphone",
+  "description": "Control a connected iPhone with Xcode Device Hub.",
+  "owner": {
+    "name": "Reidond"
+  },
+  "plugins": [
+    {
+      "name": "iphone-usb-control",
+      "source": "./plugins/iphone-usb-control",
+      "description": "Operate a paired iPhone from a Mac using Xcode Device Hub for gestures and devicectl for independent screenshots."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "reidond-iphone",
+  "interface": {
+    "displayName": "Reidond iPhone Tools"
+  },
+  "plugins": [
+    {
+      "name": "iphone-usb-control",
+      "source": {
+        "source": "local",
+        "path": "./plugins/iphone-usb-control"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

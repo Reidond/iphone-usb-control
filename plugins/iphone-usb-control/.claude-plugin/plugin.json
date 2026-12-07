@@ -1,0 +1,9 @@
+{
+  "name": "iphone-usb-control",
+  "version": "1.0.0",
+  "description": "Operate a paired iPhone from a Mac using Xcode Device Hub for gestures and devicectl for independent screenshots.",
+  "author": {
+    "name": "Reidond"
+  },
+  "repository": "https://github.com/Reidond/iphone-usb-control"
+}
