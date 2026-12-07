@@ -11,7 +11,7 @@ codex plugin marketplace add Reidond/iphone-usb-control
 codex plugin add iphone-usb-control@reidond-iphone
 ```
 
-In a new chat, try `Use $iphone-control to open Calculator on my connected iPhone and verify 7 × 8.`
+In a new chat, try `Use $iphone-usb-control:iphone-control to open Calculator on my connected iPhone and verify 7 × 8.`
 
 ## Install in Claude Code
 
